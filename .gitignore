@@ -1,0 +1,11 @@
+# build artifacts
+dist/
+build/
+release/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# หมายเหตุ: อย่า ignore *.spec — CP.spec คือไฟล์ build หลักของโปรเจกต์
