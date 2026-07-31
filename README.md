@@ -22,7 +22,7 @@ we teach Thai SMEs & office workers how to build things like this with AI.
 |---|---|
 | 🎵 TikTok | [@botplease.me](https://www.tiktok.com/@botplease.me) |
 | 📘 Facebook | [Bot Please](https://www.facebook.com/profile.php?id=61576077000830) |
-| 📸 Instagram | [@bot.please.me](https://www.instagram.com/bot.please.me/) |
+| 📸 Instagram | [@botplease.me](https://www.instagram.com/botplease.me/) |
 | ▶️ YouTube | [Bot Please](https://www.youtube.com/channel/UCf2rx8YYD3Zx4GDQ-uUe5fw) |
 | 💬 LINE | `@botplease` |
 
